@@ -1,0 +1,19 @@
+{
+  "name": "shopready-audit",
+  "version": "1.0.0",
+  "description": "ShopReady Audit by Mawlii Digital checks a public Shopify storefront's catalog, product details, store policies, and checkout signals, then returns a score and prioritized recommendations.",
+  "author": {
+    "name": "J.A. Miller / Mawlii Digital",
+    "email": "contact@mawlii.com",
+    "url": "https://github.com/JAMiller-Mawlii"
+  },
+  "homepage": "https://shopready.mawlii.com/",
+  "repository": "https://github.com/JAMiller-Mawlii/shopready-audit-plugin",
+  "license": "MIT",
+  "keywords": [
+    "shopready",
+    "shopready-audit",
+    "shopready audit"
+  ],
+  "logo": "assets/logo.svg"
+}
